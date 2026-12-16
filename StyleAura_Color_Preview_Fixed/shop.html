@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StyleAura | Gen Z Fits for Every Budget</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="top-strip">STYLE YOUR WAY · FREE SHIPPING ON DEMO ORDERS OVER ₱999</div>
+  <header class="site-header">
+    <a class="logo" href="index.html">Style<span>Aura</span></a>
+    <a class="cart-button cart-link" href="cart.html">Bag <span class="cart-count" id="cartCount">0</span></a>
+  </header>
+  <main class="page-main shop-page">
+    <section class="section" id="shop">
+      <div class="section-title">
+        <div><p class="eyebrow">THE LATEST FINDS</p><h2>Find your fit</h2>
+        <p class="muted">Affordable everyday pieces for different styles and identities.</p></div>
+        <span class="item-count" id="itemCount">250 styles</span>
+      </div>
+
+      <div class="filter-panel">
+        <input id="searchInput" type="search" placeholder="Search tees, jeans, hoodies...">
+        <select id="genderFilter" aria-label="Filter by gender">
+          <option value="All">All styles</option>
+          <option value="Women">Women</option>
+          <option value="Men">Men</option>
+          <option value="Unisex">Unisex</option>
+        </select>
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="All">All categories</option>
+          <option value="Tops">Tops</option>
+          <option value="Bottoms">Bottoms</option>
+          <option value="Dresses">Dresses</option>
+          <option value="Outerwear">Outerwear</option>
+          <option value="Accessories">Accessories</option>
+          <option value="Shoes">Shoes</option>
+        </select>
+        <select id="sortFilter" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="low">Price: Low to high</option>
+          <option value="high">Price: High to low</option>
+        </select>
+      </div>
+
+      <div class="quick-genders">
+        <button class="gender-chip active" data-gender="All">All</button>
+        <button class="gender-chip" data-gender="Women">Women</button>
+        <button class="gender-chip" data-gender="Men">Men</button>
+        <button class="gender-chip" data-gender="Unisex">Unisex</button>
+      </div>
+      <div id="productList" class="product-grid"></div>
+    </section>
+  <section id="productModal" class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalProductName" aria-hidden="true">
+    <div class="product-modal-card">
+      <button type="button" id="closeProductModal" class="modal-close" aria-label="Close product details">×</button>
+      <div id="productModalContent"></div>
+    </div>
+  </section>
+  </main>
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <a href="index.html" data-page="home"><span aria-hidden="true">⌂</span>Home</a>
+    <a href="shop.html" data-page="shop"><span aria-hidden="true">▦</span>Shop</a>
+    <a href="budget.html" data-page="budget"><span aria-hidden="true">✦</span>Budget</a>
+    <a href="cart.html" data-page="cart"><span aria-hidden="true">♡</span>Bag <b id="bottomCartCount">0</b></a>
+    <a href="orders.html" data-page="orders"><span aria-hidden="true">▤</span>Orders</a>
+  </nav>
+  <footer><a class="logo footer-logo" href="#home">Style<span>Aura</span></a>
+    <p>Trendy styles. Better prices. Your aura, your rules. © 2026 StyleAura</p></footer>
+</body>
+</html>
